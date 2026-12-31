@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Years-2003--2027-222222?style=for-the-badge" alt="Years 2003-2027" />
   <img src="https://img.shields.io/badge/Cards-20-2E6F65?style=for-the-badge" alt="20 Cards" />
   <img src="https://img.shields.io/badge/Zodiacs-12%2F12-D9822B?style=for-the-badge" alt="All 12 Zodiacs" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-555555?style=for-the-badge" alt="CC0 1.0 Universal" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-C93A2B?style=for-the-badge" alt="CC BY-NC-ND 4.0" /></a>
 </p>
 
 <p>
@@ -288,10 +288,15 @@ All 12 signs of the Japanese zodiac (十二支) are represented in the archive:
 ├── README.md    # Project overview & static gallery
 ├── Files/       # Artwork images (.png/.jpg/.gif) & source files (.tss/.drawio.svg)
 ├── _config.yml  # GitHub Pages configuration
-└── LICENSE      # CC0 1.0 Universal
+└── LICENSE      # CC BY-NC-ND 4.0
 ```
 
 ## License
 
-All works in this repository are released under the [CC0 1.0 Universal](LICENSE) public domain dedication.
-Feel free to explore, study, remix, and enjoy the designs and `.tss` / `.drawio.svg` source files!
+Copyright &copy; 2003–2027 **buchio**.
+
+All works in this repository are licensed under the **[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE)** license (`https://creativecommons.org/licenses/by-nc-nd/4.0/`).
+
+- Displayed raster images in `Files/` include an embedded **無断複製禁止** (No Unauthorized Reproduction) watermark.
+- `Files/2026_horse.drawio.svg` embeds copyright metadata and a watermark layer.
+- Commercial use, unauthorized reproduction, and redistribution of modified versions are prohibited.
