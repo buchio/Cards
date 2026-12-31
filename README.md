@@ -1,116 +1,253 @@
-# About this gallary
- 
-On this page you will find some of the designs we have created for greeting cards.
+<div align="center">
 
-We (mainly my wife) like tessellation designs, and we use tessellation designs based on Japanese zodiac signs for our annual New Year's cards.
+<h1>年賀状・干支テセレーション<br />Zodiac Tessellations</h1>
 
-These are mainly created using [Tess](http://www.peda.com/tess/).
- 
-We use Tess to design, and PhotoShop and gimp to edit and create our New Year's cards.
+<p><strong>Annual Japanese New Year's greeting card designs (2003–2027) built with mathematical symmetry.</strong></p>
 
-# About Tess
-
-[Tess](http://www.peda.com/tess/) is bit old but one of most useful tool to create symmetric design.
-
-
-> With Tess, you can quickly create attractive symmetric planar illustrations. While you draw, Tess will automatically maintain the symmetry group you have chosen; 24 rosette, all 7 frieze, and all 17 wallpaper groups are included. Some prize-winning entries from our annual Tessellation contest are shown on the right. Our Users Gallery shows some other interesting projects that Tess has been involved with.
-
-
-Of course, you can create symmetrical designs with various tools such as illustrator, photoshop, and gimp, but Tess is just the right tool, neither too easy nor too complicated.
-
-
-A little unfortunately, Tess is only available as a binary for Windows or classic mac OS. I am an old Mac user, so I used to use Tess on my PowerBook with PPC, but it is getting old and I feel that it could break at any time, so I put SheepShaver on my MacBook with Mac OS 9.0.2. I'm using it on my MacBook under Mac OS 9.0.2.
-
-
-# Collections
-
-## 2003
-
-<p align="center">
-  <img src="Files/2003_sheep.jpg" width="40%" />
+<p>
+  <a href="https://buchio.github.io/Cards/"><img src="https://img.shields.io/badge/Gallery-GitHub_Pages-C93A2B?style=for-the-badge" alt="GitHub Pages Gallery" /></a>
+  <img src="https://img.shields.io/badge/Years-2003--2027-222222?style=for-the-badge" alt="Years 2003-2027" />
+  <img src="https://img.shields.io/badge/Cards-20-2E6F65?style=for-the-badge" alt="20 Cards" />
+  <img src="https://img.shields.io/badge/Zodiacs-12%2F12-D9822B?style=for-the-badge" alt="All 12 Zodiacs" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-555555?style=for-the-badge" alt="CC0 1.0 Universal" /></a>
 </p>
 
-## 2004
-<p align="center">
-  <img src="Files/2004_monkey.jpg" width="40%" />
+<p>
+  <a href="https://buchio.github.io/Cards/"><strong>Explore the Interactive Gallery &rarr;</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#gallery">Browse Collection</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#zodiac-index">Zodiac Index</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#about-tess">About Tess</a>
 </p>
 
-## 2005
+</div>
+
+---
+
+## Showcase
+
 <p align="center">
-  <img src="Files/2005_rooster.png" width="60%" />
+  <a href="Files/2027_sheep.png"><img src="Files/2027_sheep.png" width="32%" alt="2027 Sheep Tessellation" /></a>
+  <a href="Files/2026_horse.png"><img src="Files/2026_horse.png" width="24%" alt="2026 Horse Spiral Tessellation" /></a>
+  <a href="Files/2024_dragon.png"><img src="Files/2024_dragon.png" width="32%" alt="2024 Dragon Tessellation" /></a>
 </p>
 
-## 2007
-<p align="center">
-  <img src="Files/2007_boar.jpg" width="50%" />
-</p>
+<p align="center"><sub>2027 Sheep (未) &middot; 2026 Horse (午) &middot; 2024 Dragon (辰)</sub></p>
 
-## 2008
-<p align="center">
-  <img src="Files/2008_rat.png" width="40%" />
-</p>
+---
 
-## 2009
-<p align="center">
-  <img src="Files/2009_ox.png" width="60%" />
-</p>
+## About This Gallery
 
-## 2010
-<p align="center">
-  <img src="Files/2010_tiger.gif" width="50%" />
-</p>
+This repository collects the greeting card designs we have created for our annual Japanese New Year's cards (*nengajō*).
 
-## 2013
-<p align="center">
-  <img src="Files/2013_snake.png" width="40%" />
-</p>
+We (mainly my wife) love tessellation designs, and every year we draw a repeating tile pattern inspired by that year's Japanese zodiac sign (*jūnishi*). Most patterns are designed with [Tess](http://www.peda.com/tess/), then colored, edited, and composed into finished New Year's cards using **Photoshop** and **GIMP**. In 2026, we also tried building a spiral Horse tessellation in **draw.io**.
 
-## 2014
-<p align="center">
-  <img src="Files/2014_horse.png" width="60%" />
-</p>
+Across **2003–2027**, the collection includes **20 designs** covering **all 12 signs of the Japanese zodiac**, along with **12 `.tss` Tess source files** and **1 `.drawio.svg` vector source file**.
 
-## 2015
-<p align="center">
-  <img src="Files/2015_sheep.png" width="60%" />
-</p>
+---
 
-## 2016
-<p align="center">
-  <img src="Files/2016_monkey.png" width="60%" />
-</p>
+## About Tess
 
-## 2017
-<p align="center">
-  <img src="Files/2017_bird.png" width="60%" />
-</p>
+[Tess](http://www.peda.com/tess/) is an older piece of software, yet it remains one of the most enjoyable and practical tools ever made for symmetric pattern design.
 
-## 2018
-<p align="center">
-  <img src="Files/2018_dog.png" width="60%" />
-</p>
+> *"With Tess, you can quickly create attractive symmetric planar illustrations. While you draw, Tess will automatically maintain the symmetry group you have chosen; 24 rosette, all 7 frieze, and all 17 wallpaper groups are included."*
 
-## 2019
-<p align="center">
-  <img src="Files/2019_boar.jpg" width="60%" />
-</p>
+While you can certainly create symmetrical designs with Illustrator, Photoshop, or GIMP, Tess hits the sweet spot — neither too rigid nor overly complicated.
 
-## 2020
-<p align="center">
-  <img src="Files/2020_rat.png" width="60%" />
-</p>
+| Symmetry Group | Included in Tess |
+| :--- | :---: |
+| Rosette groups | **24** |
+| Frieze groups | **7** |
+| Wallpaper groups | **17** |
 
-## 2022
-<p align="center">
-  <img src="Files/2022_tiger.jpg" width="40%" />
-</p>
+Unfortunately, Tess is only distributed as a binary for Windows or Classic Mac OS. As a long-time Mac user, I originally ran it on a PowerBook (PPC). As that machine aged and felt like it could fail at any moment, I set up **SheepShaver** on my MacBook with **Mac OS 9.0.2** — and we have kept Tess alive there ever since (`Tess 1.52` → `1.70` → `1.75`).
 
-## 2023
-<p align="center">
-  <img src="Files/2023_rabbit.png" width="40%" />
-</p>
+---
 
-## 2024
-<p align="center">
-  <img src="Files/2024_dragon.png" width="40%" />
-</p>
+## Zodiac Index
+
+All 12 signs of the Japanese zodiac (十二支) are represented in the archive:
+
+| Sign | English | Years |
+| :---: | :--- | :--- |
+| **子** | Rat | [2008](#y2008) &middot; [2020](#y2020) |
+| **丑** | Ox | [2009](#y2009) |
+| **寅** | Tiger | [2010](#y2010) &middot; [2022](#y2022) |
+| **卯** | Rabbit | [2023](#y2023) |
+| **辰** | Dragon | [2024](#y2024) |
+| **巳** | Snake | [2013](#y2013) |
+| **午** | Horse | [2014](#y2014) &middot; [2026](#y2026) |
+| **未** | Sheep | [2003](#y2003) &middot; [2015](#y2015) &middot; [2027](#y2027) |
+| **申** | Monkey | [2004](#y2004) &middot; [2016](#y2016) |
+| **酉** | Rooster | [2005](#y2005) &middot; [2017](#y2017) |
+| **戌** | Dog | [2018](#y2018) |
+| **亥** | Boar | [2007](#y2007) &middot; [2019](#y2019) |
+
+---
+
+## Gallery
+
+> For filtering by zodiac sign, sorting, dark mode, and a fullscreen lightbox viewer, open the **[Interactive Web Gallery](https://buchio.github.io/Cards/)**.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a id="y2027"></a>
+      <h3>2027 &mdash; 未 Sheep</h3>
+      <a href="Files/2027_sheep.png"><img src="Files/2027_sheep.png" width="380" alt="2027 Sheep (未)" /></a>
+      <br /><sub>令和9年 &middot; PNG (2212&times;1460) &middot; <a href="Files/2027_sheep.tss">2027_sheep.tss</a> (Tess 1.75)</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a id="y2026"></a>
+      <h3>2026 &mdash; 午 Horse</h3>
+      <a href="Files/2026_horse.png"><img src="Files/2026_horse.png" width="320" alt="2026 Horse (午)" /></a>
+      <br /><sub>令和8年 &middot; PNG (1600&times;1534) &middot; <a href="Files/2026_horse.drawio.svg">2026_horse.drawio.svg</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2024"></a>
+      <h3>2024 &mdash; 辰 Dragon</h3>
+      <a href="Files/2024_dragon.png"><img src="Files/2024_dragon.png" width="380" alt="2024 Dragon (辰)" /></a>
+      <br /><sub>令和6年 &middot; PNG (1106&times;730) &middot; <a href="Files/2024_dragon.tss">2024_dragon.tss</a> (Tess 1.75)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2023"></a>
+      <h3>2023 &mdash; 卯 Rabbit</h3>
+      <a href="Files/2023_rabbit.png"><img src="Files/2023_rabbit.png" width="380" alt="2023 Rabbit (卯)" /></a>
+      <br /><sub>令和5年 &middot; PNG (2331&times;1575) &middot; <a href="Files/2023_rabbit.tss">2023_rabbit.tss</a> (Tess 1.75)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2022"></a>
+      <h3>2022 &mdash; 寅 Tiger</h3>
+      <a href="Files/2022_tiger.jpg"><img src="Files/2022_tiger.jpg" width="260" alt="2022 Tiger (寅)" /></a>
+      <br /><sub>令和4年 &middot; JPG (1400&times;1812) &middot; <a href="Files/2022_tiger.tss">2022_tiger.tss</a> (Tess 1.70)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2020"></a>
+      <h3>2020 &mdash; 子 Rat</h3>
+      <a href="Files/2020_rat.png"><img src="Files/2020_rat.png" width="380" alt="2020 Rat (子)" /></a>
+      <br /><sub>令和2年 &middot; PNG (1280&times;865) &middot; <a href="Files/2020_rat.tss">2020_rat.tss</a> (Tess 1.70)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2019"></a>
+      <h3>2019 &mdash; 亥 Boar</h3>
+      <a href="Files/2019_boar.jpg"><img src="Files/2019_boar.jpg" width="360" alt="2019 Boar (亥)" /></a>
+      <br /><sub>平成31年 &middot; JPG (859&times;698) &middot; <a href="Files/2019_boar.tss">2019_boar.tss</a> (Tess 1.70)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2018"></a>
+      <h3>2018 &mdash; 戌 Dog</h3>
+      <a href="Files/2018_dog.png"><img src="Files/2018_dog.png" width="380" alt="2018 Dog (戌)" /></a>
+      <br /><sub>平成30年 &middot; PNG (1748&times;1181) &middot; <a href="Files/2018_dog.tss">2018_dog.tss</a> (Tess 1.70)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2017"></a>
+      <h3>2017 &mdash; 酉 Rooster</h3>
+      <a href="Files/2017_bird.png"><img src="Files/2017_bird.png" width="380" alt="2017 Rooster (酉)" /></a>
+      <br /><sub>平成29年 &middot; PNG (1748&times;1181) &middot; <a href="Files/2017_bird.tss">2017_bird.tss</a> (Tess 1.70)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2016"></a>
+      <h3>2016 &mdash; 申 Monkey</h3>
+      <a href="Files/2016_monkey.png"><img src="Files/2016_monkey.png" width="380" alt="2016 Monkey (申)" /></a>
+      <br /><sub>平成28年 &middot; PNG (1748&times;1181) &middot; <a href="Files/2016_monkey.tss">2016_monkey.tss</a> (Tess 1.70)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2015"></a>
+      <h3>2015 &mdash; 未 Sheep</h3>
+      <a href="Files/2015_sheep.png"><img src="Files/2015_sheep.png" width="360" alt="2015 Sheep (未)" /></a>
+      <br /><sub>平成27年 &middot; PNG (1134&times;912) &middot; <a href="Files/2015_sheep.tss">2015_sheep.tss</a> (Tess 1.70)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2014"></a>
+      <h3>2014 &mdash; 午 Horse</h3>
+      <a href="Files/2014_horse.png"><img src="Files/2014_horse.png" width="380" alt="2014 Horse (午)" /></a>
+      <br /><sub>平成26年 &middot; PNG (2176&times;1641) &middot; <a href="Files/2014_horse.tss">2014_horse.tss</a> (Tess 1.70)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2013"></a>
+      <h3>2013 &mdash; 巳 Snake</h3>
+      <a href="Files/2013_snake.png"><img src="Files/2013_snake.png" width="240" alt="2013 Snake (巳)" /></a>
+      <br /><sub>平成25年 &middot; PNG (485&times;698)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2010"></a>
+      <h3>2010 &mdash; 寅 Tiger</h3>
+      <a href="Files/2010_tiger.gif"><img src="Files/2010_tiger.gif" width="360" alt="2010 Tiger (寅)" /></a>
+      <br /><sub>平成22年 &middot; GIF (850&times;698)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2009"></a>
+      <h3>2009 &mdash; 丑 Ox</h3>
+      <a href="Files/2009_ox.png"><img src="Files/2009_ox.png" width="380" alt="2009 Ox (丑)" /></a>
+      <br /><sub>平成21年 &middot; PNG (1748&times;1181)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2008"></a>
+      <h3>2008 &mdash; 子 Rat</h3>
+      <a href="Files/2008_rat.png"><img src="Files/2008_rat.png" width="250" alt="2008 Rat (子)" /></a>
+      <br /><sub>平成20年 &middot; PNG (1181&times;1654)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2007"></a>
+      <h3>2007 &mdash; 亥 Boar</h3>
+      <a href="Files/2007_boar.jpg"><img src="Files/2007_boar.jpg" width="360" alt="2007 Boar (亥)" /></a>
+      <br /><sub>平成19年 &middot; JPG (850&times;698)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2005"></a>
+      <h3>2005 &mdash; 酉 Rooster</h3>
+      <a href="Files/2005_rooster.png"><img src="Files/2005_rooster.png" width="360" alt="2005 Rooster (酉)" /></a>
+      <br /><sub>平成17年 &middot; PNG (859&times;698)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <a id="y2004"></a>
+      <h3>2004 &mdash; 申 Monkey</h3>
+      <a href="Files/2004_monkey.jpg"><img src="Files/2004_monkey.jpg" width="240" alt="2004 Monkey (申)" /></a>
+      <br /><sub>平成16年 &middot; JPG (1181&times;1748) &middot; <a href="Files/2004_monkey.tss">2004_monkey.tss</a> (Tess 1.52)</sub>
+    </td>
+    <td align="center" valign="top">
+      <a id="y2003"></a>
+      <h3>2003 &mdash; 未 Sheep</h3>
+      <a href="Files/2003_sheep.jpg"><img src="Files/2003_sheep.jpg" width="240" alt="2003 Sheep (未)" /></a>
+      <br /><sub>平成15年 &middot; JPG (1181&times;1748)</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Repository Structure
+
+```text
+.
+├── index.html   # Interactive gallery site for GitHub Pages
+├── README.md    # Project overview & static gallery
+├── Files/       # Artwork images (.png/.jpg/.gif) & source files (.tss/.drawio.svg)
+├── _config.yml  # GitHub Pages configuration
+└── LICENSE      # CC0 1.0 Universal
+```
+
+## License
+
+All works in this repository are released under the [CC0 1.0 Universal](LICENSE) public domain dedication.
+Feel free to explore, study, remix, and enjoy the designs and `.tss` / `.drawio.svg` source files!
