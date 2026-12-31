@@ -109,6 +109,15 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
+    #zodiac,
+    #about {
+      scroll-margin-top: 72px;
+    }
+
+    #gallery {
+      scroll-margin-top: 128px;
+    }
+
     body {
       margin: 0;
       font-family: var(--font-sans);
@@ -599,6 +608,37 @@
       border-color: var(--accent);
     }
 
+    .select-pill {
+      appearance: none;
+      -webkit-appearance: none;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.42rem 1.85rem 0.42rem 0.85rem;
+      cursor: pointer;
+      background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+      background-position: calc(100% - 14px) calc(50% + 1px), calc(100% - 9px) calc(50% + 1px);
+      background-size: 5px 5px, 5px 5px;
+      background-repeat: no-repeat;
+      transition: border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .select-pill:hover,
+    .select-pill:focus-visible {
+      color: var(--text);
+      border-color: var(--border-strong);
+      outline: none;
+    }
+
+    .select-pill:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     .result-count {
       font-size: 0.82rem;
       color: var(--text-muted);
@@ -732,6 +772,7 @@
     }
 
     .card-body {
+      flex: 1;
       padding: 0.95rem 1.05rem 1rem;
       display: flex;
       flex-direction: column;
@@ -790,7 +831,83 @@
       font-weight: 500;
     }
 
+    .card-pattern {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .pattern-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .pattern-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    .pattern-chip.heesch {
+      background: var(--accent-soft);
+      border-color: rgba(201, 58, 43, 0.25);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .pattern-chip.non-heesch {
+      background: var(--bg-subtle);
+      border-style: dashed;
+      border-color: var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    .heesch-legend {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin-top: 1rem;
+    }
+
+    .heesch-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      padding: 0.5rem 0.7rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .heesch-item code {
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.78rem;
+      color: var(--accent);
+    }
+
+    .pattern-note {
+      margin: 0;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
     .card-meta {
+      margin-top: auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -856,6 +973,8 @@
       border-radius: var(--radius-lg);
       padding: clamp(1.4rem, 3vw, 2rem);
       box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
     }
 
     .about-card h3 {
@@ -921,6 +1040,43 @@
       font-weight: 600;
       color: var(--text-secondary);
       letter-spacing: 0.02em;
+    }
+
+    .about-preview {
+      margin-top: auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--mat-bg);
+      padding: 0.65rem;
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .about-preview:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .about-preview img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: calc(var(--radius-md) - 6px);
+      background: #fff;
+    }
+
+    .about-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.15rem;
     }
 
     .tool-timeline {
@@ -1069,8 +1225,16 @@
 
     .lb-info {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 0.9rem;
+      max-width: 68ch;
+    }
+
+    .lb-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
     }
 
     .lb-title {
@@ -1082,9 +1246,16 @@
 
     .lb-sub {
       margin-top: 0.2rem;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
       font-family: var(--font-mono);
+    }
+
+    .lb-note {
+      margin: 0.45rem 0 0;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
     }
 
     .lb-actions {
@@ -1173,6 +1344,9 @@
       }
       .zodiac-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .heesch-legend {
+        grid-template-columns: 1fr;
       }
       .lb-footer {
         flex-direction: column;
@@ -1309,6 +1483,17 @@
         <div class="controls-group">
           <button class="pill" type="button" id="filter-all" aria-pressed="true">All (20)</button>
           <button class="pill" type="button" id="filter-source" aria-pressed="false">Has Source (13)</button>
+          <label class="sr-only" for="filter-heesch">Filter by Heesch type</label>
+          <select id="filter-heesch" class="select-pill" aria-label="Filter by Heesch type">
+            <option value="">All Heesch types</option>
+            <option value="C3C3C3C3C3C3">C3C3C3C3C3C3 (p3)</option>
+            <option value="TTTTTT">TTTTTT (p1 hex)</option>
+            <option value="TTTT">TTTT (p1 quad)</option>
+            <option value="TGTG">TGTG (pg glide)</option>
+            <option value="TCTC">TCTC (p2 half-turn)</option>
+            <option value="mirror">Non-Heesch: Mirror (cm/pmg)</option>
+            <option value="non-periodic">Non-Heesch: Modulo Krinkle</option>
+          </select>
           <button class="pill pill-accent" type="button" id="active-zodiac-pill" hidden></button>
         </div>
         <div class="controls-group">
@@ -1357,8 +1542,9 @@
             <div class="tool-timeline" aria-label="Source versions used across the archive">
               <span class="tool-chip">2004: Tess 1.52</span>
               <span class="tool-chip">2014–2022: Tess 1.70</span>
-              <span class="tool-chip">2023–2027: Tess 1.75</span>
-              <span class="tool-chip">2026: draw.io</span>
+              <span class="tool-chip">2023–2024: Tess 1.75</span>
+              <span class="tool-chip">2026: Modulo Krinkle (draw.io)</span>
+              <span class="tool-chip">2027: Tess 1.75 + AGY</span>
             </div>
           </article>
 
@@ -1370,7 +1556,7 @@
             <p>
               You can draw symmetric illustrations in Illustrator, Photoshop, or GIMP, of course — yet Tess hits the exact sweet spot: neither too rigid nor overly complicated. You sketch a single motif and watch the plane lock together instantaneously.
             </p>
-            <div class="symmetry-stats" aria-label="Symmetry groups supported by Tess">
+            <div class="symmetry-stats" aria-label="Symmetry groups supported by Tess" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
               <div class="sym-box">
                 <div class="sym-num">24</div>
                 <div class="sym-lbl">Rosette</div>
@@ -1383,7 +1569,62 @@
                 <div class="sym-num">17</div>
                 <div class="sym-lbl">Wallpaper</div>
               </div>
+              <div class="sym-box">
+                <div class="sym-num">28</div>
+                <div class="sym-lbl">Heesch</div>
+              </div>
             </div>
+            <div class="heesch-legend" aria-label="Heesch edge notation used by Tess">
+              <div class="heesch-item"><code>T</code><span>Translation (parallel shift)</span></div>
+              <div class="heesch-item"><code>C</code><span>Half-turn (180° edge center)</span></div>
+              <div class="heesch-item"><code>C3/4/6</code><span>Vertex rotation (120°/90°/60°)</span></div>
+              <div class="heesch-item"><code>G</code><span>Glide reflection (flip + shift)</span></div>
+            </div>
+            <p style="margin-top:0.85rem;font-size:0.78rem;color:var(--text-muted);">
+              Heesch types apply to <strong>asymmetric</strong> tiles without mirrors (<code>p1, p2, p3, p4, p6, pg, pgg</code>). Mirror-symmetric designs (<code>cm</code> / <code>pmg</code>) and the non-periodic 2026 <em>Modulo Krinkle Tiling</em> are labeled outside the 28 types. Entries marked <em>est.</em> can be confirmed directly in Tess.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <span class="eyebrow" style="margin-bottom:0.85rem;">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              2026 Side Story
+            </span>
+            <h3>Modulo Krinkle Tiling</h3>
+            <p>
+              For the 2026 Year of the Horse card, we stepped outside Tess to experiment with <strong>Modulo Krinkle Tiling</strong> — a newly discovered family of non-periodic, spiral-like monohedral tilings built from elementary modular arithmetic, published by Miki Imura in 2025 (<a class="inline-link" href="https://arxiv.org/abs/2506.07638" target="_blank" rel="noopener noreferrer">arXiv:2506.07638</a>).
+            </p>
+            <p>
+              I first reproduced the spiraling horse geometry by hand in <strong>draw.io</strong> (<code>2026_horse.drawio.svg</code>) directly from the paper, and then went on to build a dedicated editor: <a class="inline-link" href="https://github.com/buchio/modulo_krinkle_tiling_editor" target="_blank" rel="noopener noreferrer">buchio/modulo_krinkle_tiling_editor</a>.
+            </p>
+            <div class="about-links" style="margin-bottom:1.1rem;">
+              <a class="btn btn-primary" href="https://github.com/buchio/modulo_krinkle_tiling_editor" target="_blank" rel="noopener noreferrer">Open Editor Repo &rarr;</a>
+              <a class="btn btn-secondary" href="https://arxiv.org/abs/2506.07638" target="_blank" rel="noopener noreferrer">Paper (arXiv)</a>
+            </div>
+            <button class="about-preview" type="button" data-open-year="2026" aria-label="Inspect 2026 Horse Modulo Krinkle Tiling artwork">
+              <img src="Files/2026_horse.png" alt="2026 Horse Modulo Krinkle Tiling in monochrome" width="1600" height="1534" loading="lazy" decoding="async" />
+            </button>
+          </article>
+
+          <article class="about-card">
+            <span class="eyebrow" style="margin-bottom:0.85rem;">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              2027 Milestone
+            </span>
+            <h3>A New Workflow with AGY</h3>
+            <p>
+              The 2027 Year of the Sheep card marks a major turning point in how we make these designs. Only the base tessellation pattern was created in <strong>Tess</strong> (<code>2027_sheep.tss</code>).
+            </p>
+            <p>
+              All subsequent image processing and finishing were carried out entirely through conversation with <strong>AGY (Antigravity)</strong> — without opening GIMP, Photoshop, or any traditional image-editing software.
+            </p>
+            <div class="tool-timeline" style="margin-bottom:1.1rem;">
+              <span class="tool-chip">Base: Tess 1.75</span>
+              <span class="tool-chip">Processing: AGY chat only</span>
+            </div>
+            <button class="about-preview" type="button" data-open-year="2027" aria-label="Inspect 2027 Sheep artwork">
+              <img src="Files/2027_sheep.png" alt="2027 Sheep tessellation finished with AGY" width="2212" height="1460" loading="lazy" decoding="async" />
+            </button>
           </article>
         </div>
       </div>
@@ -1426,8 +1667,13 @@
       <div class="lb-info">
         <span class="hanko" id="lb-kanji" aria-hidden="true"></span>
         <div>
-          <div class="lb-title" id="lb-title"></div>
+          <div class="lb-title-row">
+            <div class="lb-title" id="lb-title"></div>
+            <span class="pattern-chip" id="lb-heesch"></span>
+            <span class="pattern-chip" id="lb-pattern"></span>
+          </div>
           <div class="lb-sub" id="lb-sub"></div>
+          <p class="lb-note" id="lb-note"></p>
         </div>
       </div>
       <div class="lb-actions">
@@ -1456,31 +1702,32 @@
     const ZODIAC_MAP = Object.fromEntries(ZODIACS.map(z => [z.id, z]));
 
     const CARDS = [
-      { year: 2027, era: '令和9年',  zodiac: 'sheep',   file: 'Files/2027_sheep.png',   format: 'PNG', w: 2212, h: 1460, kb: 1687, src: 'Files/2027_sheep.tss',        srcLabel: '.tss',        tool: 'Tess 1.75' },
-      { year: 2026, era: '令和8年',  zodiac: 'horse',   file: 'Files/2026_horse.png',   format: 'PNG', w: 1600, h: 1534, kb: 1299, src: 'Files/2026_horse.drawio.svg', srcLabel: '.drawio.svg', tool: 'draw.io' },
-      { year: 2024, era: '令和6年',  zodiac: 'dragon',  file: 'Files/2024_dragon.png',  format: 'PNG', w: 1106, h: 730,  kb: 252,  src: 'Files/2024_dragon.tss',       srcLabel: '.tss',        tool: 'Tess 1.75' },
-      { year: 2023, era: '令和5年',  zodiac: 'rabbit',  file: 'Files/2023_rabbit.png',  format: 'PNG', w: 2331, h: 1575, kb: 590,  src: 'Files/2023_rabbit.tss',       srcLabel: '.tss',        tool: 'Tess 1.75' },
-      { year: 2022, era: '令和4年',  zodiac: 'tiger',   file: 'Files/2022_tiger.jpg',   format: 'JPG', w: 1400, h: 1812, kb: 880,  src: 'Files/2022_tiger.tss',        srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2020, era: '令和2年',  zodiac: 'rat',     file: 'Files/2020_rat.png',     format: 'PNG', w: 1280, h: 865,  kb: 442,  src: 'Files/2020_rat.tss',          srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2019, era: '平成31年', zodiac: 'boar',    file: 'Files/2019_boar.jpg',    format: 'JPG', w: 859,  h: 698,  kb: 197,  src: 'Files/2019_boar.tss',         srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2018, era: '平成30年', zodiac: 'dog',     file: 'Files/2018_dog.png',     format: 'PNG', w: 1748, h: 1181, kb: 1069, src: 'Files/2018_dog.tss',          srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2017, era: '平成29年', zodiac: 'rooster', file: 'Files/2017_bird.png',    format: 'PNG', w: 1748, h: 1181, kb: 1218, src: 'Files/2017_bird.tss',         srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2016, era: '平成28年', zodiac: 'monkey',  file: 'Files/2016_monkey.png',  format: 'PNG', w: 1748, h: 1181, kb: 1522, src: 'Files/2016_monkey.tss',       srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2015, era: '平成27年', zodiac: 'sheep',   file: 'Files/2015_sheep.png',   format: 'PNG', w: 1134, h: 912,  kb: 779,  src: 'Files/2015_sheep.tss',        srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2014, era: '平成26年', zodiac: 'horse',   file: 'Files/2014_horse.png',   format: 'PNG', w: 2176, h: 1641, kb: 1295, src: 'Files/2014_horse.tss',        srcLabel: '.tss',        tool: 'Tess 1.70' },
-      { year: 2013, era: '平成25年', zodiac: 'snake',   file: 'Files/2013_snake.png',   format: 'PNG', w: 485,  h: 698,  kb: 300,  src: null, srcLabel: null, tool: null },
-      { year: 2010, era: '平成22年', zodiac: 'tiger',   file: 'Files/2010_tiger.gif',   format: 'GIF', w: 850,  h: 698,  kb: 83,   src: null, srcLabel: null, tool: null },
-      { year: 2009, era: '平成21年', zodiac: 'ox',      file: 'Files/2009_ox.png',      format: 'PNG', w: 1748, h: 1181, kb: 371,  src: null, srcLabel: null, tool: null },
-      { year: 2008, era: '平成20年', zodiac: 'rat',     file: 'Files/2008_rat.png',     format: 'PNG', w: 1181, h: 1654, kb: 764,  src: null, srcLabel: null, tool: null },
-      { year: 2007, era: '平成19年', zodiac: 'boar',    file: 'Files/2007_boar.jpg',    format: 'JPG', w: 850,  h: 698,  kb: 246,  src: null, srcLabel: null, tool: null },
-      { year: 2005, era: '平成17年', zodiac: 'rooster', file: 'Files/2005_rooster.png', format: 'PNG', w: 859,  h: 698,  kb: 286,  src: null, srcLabel: null, tool: null },
-      { year: 2004, era: '平成16年', zodiac: 'monkey',  file: 'Files/2004_monkey.jpg',  format: 'JPG', w: 1181, h: 1748, kb: 621,  src: 'Files/2004_monkey.tss',       srcLabel: '.tss',        tool: 'Tess 1.52' },
-      { year: 2003, era: '平成15年', zodiac: 'sheep',   file: 'Files/2003_sheep.jpg',   format: 'JPG', w: 1181, h: 1748, kb: 429,  src: null, srcLabel: null, tool: null }
+      { year: 2027, era: '令和9年',  zodiac: 'sheep',   file: 'Files/2027_sheep.png',   format: 'PNG', w: 2212, h: 1460, kb: 1687, src: 'Files/2027_sheep.tss',        srcLabel: '.tss',        tool: 'Tess 1.75 + AGY', heesch: 'C3C3C3C3C3C3', heeschEst: false, heeschCat: 'C3C3C3C3C3C3', pattern: 'p3',  note: 'Three sheep (white, pale yellow, pale green) intertwine around swirling olive horns in 120° rotational symmetry. Base drawn in Tess; all post-processing done solely via conversation with AGY (no GIMP/Photoshop).' },
+      { year: 2026, era: '令和8年',  zodiac: 'horse',   file: 'Files/2026_horse.png',   format: 'PNG', w: 1600, h: 1534, kb: 1299, src: 'Files/2026_horse.drawio.svg', srcLabel: '.drawio.svg', tool: 'draw.io',   heesch: null,           heeschEst: false, heeschCat: 'non-periodic', pattern: 'Modulo Krinkle', note: 'Non-periodic spiral monohedral tiling reproduced in draw.io from Miki Imura’s 2025 paper (arXiv:2506.07638), inspiring modulo_krinkle_tiling_editor.' },
+      { year: 2024, era: '令和6年',  zodiac: 'dragon',  file: 'Files/2024_dragon.png',  format: 'PNG', w: 1106, h: 730,  kb: 252,  src: 'Files/2024_dragon.tss',       srcLabel: '.tss',        tool: 'Tess 1.75', heesch: 'TTTTTT',       heeschEst: true,  heeschCat: 'TTTTTT',       pattern: 'p1',  note: 'Repeating pink-and-white dragons holding glowing yellow orbs with cyan curled tails in staggered diagonal rows.' },
+      { year: 2023, era: '令和5年',  zodiac: 'rabbit',  file: 'Files/2023_rabbit.png',  format: 'PNG', w: 2331, h: 1575, kb: 590,  src: 'Files/2023_rabbit.tss',       srcLabel: '.tss',        tool: 'Tess 1.75', heesch: 'C3C3C3C3C3C3', heeschEst: false, heeschCat: 'C3C3C3C3C3C3', pattern: 'p3',  note: 'Three-color interlocking rabbits (pink, white, pale yellow) on the same 60°/120° equilateral lattice as 2014 & 2027.' },
+      { year: 2022, era: '令和4年',  zodiac: 'tiger',   file: 'Files/2022_tiger.jpg',   format: 'JPG', w: 1400, h: 1812, kb: 880,  src: 'Files/2022_tiger.tss',        srcLabel: '.tss',        tool: 'Tess 1.70', heesch: null,           heeschEst: false, heeschCat: 'mirror',       pattern: 'cm (mirror)',  note: 'Symmetrical tiger faces in four earthy tones stacked densely in a brick-shifted grid (outside asymmetric Heesch types).' },
+      { year: 2020, era: '令和2年',  zodiac: 'rat',     file: 'Files/2020_rat.png',     format: 'PNG', w: 1280, h: 865,  kb: 442,  src: 'Files/2020_rat.tss',          srcLabel: '.tss',        tool: 'Tess 1.70', heesch: 'TGTG',         heeschEst: true,  heeschCat: 'TGTG',         pattern: 'pg / p1', note: 'Minimalist pink-and-white mice standing in vertical columns, tail meeting nose; .tss boundary includes a vertical flip (y→200−y).' },
+      { year: 2019, era: '平成31年', zodiac: 'boar',    file: 'Files/2019_boar.jpg',    format: 'JPG', w: 859,  h: 698,  kb: 197,  src: 'Files/2019_boar.tss',         srcLabel: '.tss',        tool: 'Tess 1.70', heesch: 'TGTG',         heeschEst: true,  heeschCat: 'TGTG',         pattern: 'pg / p1', note: 'Olive-green striped boars facing left with orange snouts; .tss boundary shares the y=100 flipped edge structure with 2020.' },
+      { year: 2018, era: '平成30年', zodiac: 'dog',     file: 'Files/2018_dog.png',     format: 'PNG', w: 1748, h: 1181, kb: 1069, src: 'Files/2018_dog.tss',          srcLabel: '.tss',        tool: 'Tess 1.70', heesch: null,           heeschEst: false, heeschCat: 'mirror',       pattern: 'cm (mirror)',  note: 'Alternating olive and brown symmetrical dog faces tiled in staggered columns, paired with a dog photo and New Year greeting.' },
+      { year: 2017, era: '平成29年', zodiac: 'rooster', file: 'Files/2017_bird.png',    format: 'PNG', w: 1748, h: 1181, kb: 1218, src: 'Files/2017_bird.tss',         srcLabel: '.tss',        tool: 'Tess 1.70', heesch: 'TTTT',         heeschEst: false, heeschCat: 'TTTT',         pattern: 'p1',  note: 'Vivid cyan, magenta, yellow, and green birds flying diagonally on an orthogonal (200,0)–(0,200) translation lattice.' },
+      { year: 2016, era: '平成28年', zodiac: 'monkey',  file: 'Files/2016_monkey.png',  format: 'PNG', w: 1748, h: 1181, kb: 1522, src: 'Files/2016_monkey.tss',       srcLabel: '.tss',        tool: 'Tess 1.70', heesch: null,           heeschEst: false, heeschCat: 'mirror',       pattern: 'pmg (mirror)', note: 'Symmetrical monkey faces flipping upright and upside-down row by row, with one bright green monkey hidden as an Easter egg.' },
+      { year: 2015, era: '平成27年', zodiac: 'sheep',   file: 'Files/2015_sheep.png',   format: 'PNG', w: 1134, h: 912,  kb: 779,  src: 'Files/2015_sheep.tss',        srcLabel: '.tss',        tool: 'Tess 1.70', heesch: 'TTTTTT',       heeschEst: true,  heeschCat: 'TTTTTT',       pattern: 'p1',  note: 'Pastel four-color sheep with prominent blue-and-gold spiral horns tiled in a staggered brick grid.' },
+      { year: 2014, era: '平成26年', zodiac: 'horse',   file: 'Files/2014_horse.png',   format: 'PNG', w: 2176, h: 1641, kb: 1295, src: 'Files/2014_horse.tss',        srcLabel: '.tss',        tool: 'Tess 1.70', heesch: 'C3C3C3C3C3C3', heeschEst: false, heeschCat: 'C3C3C3C3C3C3', pattern: 'p3',  note: 'Interlocking yellow, blue, and maroon horses on the same 60°/120° equilateral lattice as 2023 & 2027.' },
+      { year: 2013, era: '平成25年', zodiac: 'snake',   file: 'Files/2013_snake.png',   format: 'PNG', w: 485,  h: 698,  kb: 300,  src: null, srcLabel: null, tool: null, heesch: 'TCTC',   heeschEst: true,  heeschCat: 'TCTC',   pattern: 'p2', note: 'Square tiles pairing two green or yellow snakes in 180° point symmetry (yin-yang S-curve), with one lucky red-and-white (紅白) accent tile.' },
+      { year: 2010, era: '平成22年', zodiac: 'tiger',   file: 'Files/2010_tiger.gif',   format: 'GIF', w: 850,  h: 698,  kb: 83,   src: null, srcLabel: null, tool: null, heesch: 'TTTTTT', heeschEst: true,  heeschCat: 'TTTTTT', pattern: 'p1', note: 'Cheerful yellow striped tigers marching left in staggered horizontal translation rows.' },
+      { year: 2009, era: '平成21年', zodiac: 'ox',      file: 'Files/2009_ox.png',      format: 'PNG', w: 1748, h: 1181, kb: 371,  src: null, srcLabel: null, tool: null, heesch: 'TGTG',   heeschEst: false, heeschCat: 'TGTG',   pattern: 'pg', note: 'Horizontal frieze of colorful cows flipping upright and upside-down with a half-tile shift between rows.' },
+      { year: 2008, era: '平成20年', zodiac: 'rat',     file: 'Files/2008_rat.png',     format: 'PNG', w: 1181, h: 1654, kb: 764,  src: null, srcLabel: null, tool: null, heesch: 'TTTTTT', heeschEst: true,  heeschCat: 'TTTTTT', pattern: 'p1', note: 'Three-color mice (purple, teal, gray) facing down-left with curling tails interlocking across the plane.' },
+      { year: 2007, era: '平成19年', zodiac: 'boar',    file: 'Files/2007_boar.jpg',    format: 'JPG', w: 850,  h: 698,  kb: 246,  src: null, srcLabel: null, tool: null, heesch: 'C3C3C3C3C3C3', heeschEst: false, heeschCat: 'C3C3C3C3C3C3', pattern: 'p3', note: 'Yellow boars whose pink snouts and tusks meet in clusters of three at 120° rotational vertices.' },
+      { year: 2005, era: '平成17年', zodiac: 'rooster', file: 'Files/2005_rooster.png', format: 'PNG', w: 859,  h: 698,  kb: 286,  src: null, srcLabel: null, tool: null, heesch: 'TTTTTT', heeschEst: true,  heeschCat: 'TTTTTT', pattern: 'p1', note: 'Pastel roosters facing left in staggered rows, framed around a blue silhouette band reading "A Happy New Year !!".' },
+      { year: 2004, era: '平成16年', zodiac: 'monkey',  file: 'Files/2004_monkey.jpg',  format: 'JPG', w: 1181, h: 1748, kb: 621,  src: 'Files/2004_monkey.tss',       srcLabel: '.tss',        tool: 'Tess 1.52', heesch: 'C3C3C3C3C3C3', heeschEst: false, heeschCat: 'C3C3C3C3C3C3', pattern: 'p3', note: 'Classic 120° rotational vortex where three brown, yellow, and cyan monkeys spiral together by their tails.' },
+      { year: 2003, era: '平成15年', zodiac: 'sheep',   file: 'Files/2003_sheep.jpg',   format: 'JPG', w: 1181, h: 1748, kb: 429,  src: null, srcLabel: null, tool: null, heesch: 'TTTTTT', heeschEst: true,  heeschCat: 'TTTTTT', pattern: 'p1', note: 'Wide-eyed yellow sheep with orange curling horns arranged in staggered vertical translation columns.' }
     ];
 
     const state = {
       zodiac: null,
       sourceOnly: false,
+      heesch: '',
       sort: 'desc',
       view: 'masonry',
       lightboxYear: null
@@ -1491,6 +1738,7 @@
     const zodiacClear = $('#zodiac-clear');
     const filterAllBtn = $('#filter-all');
     const filterSourceBtn = $('#filter-source');
+    const filterHeeschSel = $('#filter-heesch');
     const activeZodiacPill = $('#active-zodiac-pill');
     const sortToggle = $('#sort-toggle');
     const viewMasonryBtn = $('#view-masonry');
@@ -1505,7 +1753,10 @@
     const lbImg = $('#lb-img');
     const lbKanji = $('#lb-kanji');
     const lbTitle = $('#lb-title');
+    const lbHeesch = $('#lb-heesch');
+    const lbPattern = $('#lb-pattern');
     const lbSub = $('#lb-sub');
+    const lbNote = $('#lb-note');
     const lbDownloadImg = $('#lb-download-img');
     const lbDownloadSrc = $('#lb-download-src');
     const lbClose = $('#lb-close');
@@ -1524,8 +1775,19 @@
       if (state.sourceOnly) {
         list = list.filter(c => Boolean(c.src));
       }
+      if (state.heesch) {
+        list = list.filter(c => c.heeschCat === state.heesch);
+      }
       list.sort((a, b) => state.sort === 'desc' ? b.year - a.year : a.year - b.year);
       return list;
+    }
+
+    function heeschBadgeHTML(card) {
+      if (card.heesch) {
+        const suffix = card.heeschEst ? ' (est.)' : '';
+        return `<span class="pattern-chip heesch" title="Heesch classification (Tess notation)">${card.heesch}${suffix}</span>`;
+      }
+      return `<span class="pattern-chip non-heesch" title="Outside the 28 classical asymmetric Heesch types">Non-Heesch</span>`;
     }
 
     function getColumnCount() {
@@ -1596,6 +1858,13 @@
               <div class="card-animal">${z.en}${card.tool ? ` · ${card.tool}` : ''}</div>
             </div>
           </div>
+          <div class="card-pattern">
+            <div class="pattern-chips">
+              ${heeschBadgeHTML(card)}
+              <span class="pattern-chip">${card.pattern}</span>
+            </div>
+            <p class="pattern-note">${card.note}</p>
+          </div>
           <div class="card-meta">
             <span class="card-specs">${card.format} · ${card.w}×${card.h}</span>
             ${srcMarkup}
@@ -1636,15 +1905,22 @@
           galleryRoot.appendChild(d);
           return d;
         });
+        const heights = Array(colCount).fill(0);
         list.forEach((card, i) => {
-          cols[i % colCount].appendChild(createCardElement(card));
+          let targetIdx = i;
+          if (i >= colCount) {
+            targetIdx = heights.indexOf(Math.min(...heights));
+          }
+          cols[targetIdx].appendChild(createCardElement(card));
+          heights[targetIdx] += (card.h / card.w) + 0.58;
         });
       }
     }
 
     function updateControls() {
-      filterAllBtn.setAttribute('aria-pressed', String(!state.sourceOnly && !state.zodiac));
+      filterAllBtn.setAttribute('aria-pressed', String(!state.sourceOnly && !state.zodiac && !state.heesch));
       filterSourceBtn.setAttribute('aria-pressed', String(state.sourceOnly));
+      filterHeeschSel.value = state.heesch;
       sortToggle.innerHTML = state.sort === 'desc' ? 'Newest &darr;' : 'Oldest &uarr;';
       viewMasonryBtn.setAttribute('aria-pressed', String(state.view === 'masonry'));
       viewUniformBtn.setAttribute('aria-pressed', String(state.view === 'uniform'));
@@ -1686,7 +1962,16 @@
       lbImg.alt = `${card.year} ${z.en} (${z.kanji}) tessellation design`;
       lbKanji.textContent = z.kanji;
       lbTitle.textContent = `${card.year} — ${z.en}`;
+      if (card.heesch) {
+        lbHeesch.className = 'pattern-chip heesch';
+        lbHeesch.textContent = `Heesch: ${card.heesch}${card.heeschEst ? ' (est.)' : ''}`;
+      } else {
+        lbHeesch.className = 'pattern-chip non-heesch';
+        lbHeesch.textContent = 'Non-Heesch';
+      }
+      lbPattern.textContent = card.pattern;
       lbSub.textContent = `${card.era} · ${card.format} · ${card.w}×${card.h} · ${formatSize(card.kb)}${card.tool ? ` · ${card.tool}` : ''}`;
+      lbNote.textContent = card.note;
 
       lbDownloadImg.href = card.file;
       lbDownloadImg.setAttribute('download', card.file.split('/').pop());
@@ -1720,11 +2005,17 @@
     filterAllBtn.addEventListener('click', () => {
       state.sourceOnly = false;
       state.zodiac = null;
+      state.heesch = '';
       updateUI();
     });
 
     filterSourceBtn.addEventListener('click', () => {
       state.sourceOnly = !state.sourceOnly;
+      updateUI();
+    });
+
+    filterHeeschSel.addEventListener('change', (e) => {
+      state.heesch = e.target.value;
       updateUI();
     });
 
@@ -1741,6 +2032,7 @@
     resetFiltersBtn.addEventListener('click', () => {
       state.zodiac = null;
       state.sourceOnly = false;
+      state.heesch = '';
       updateUI();
     });
 
