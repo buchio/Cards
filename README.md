@@ -293,7 +293,7 @@ All 12 signs of the Japanese zodiac (十二支) are represented in the archive:
 
 ## License
 
-Copyright &copy; 2003–2027 **buchio**.
+Copyright &copy; 2003–2027 **asanos**.
 
 All works in this repository are licensed under the **[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE)** license (`https://creativecommons.org/licenses/by-nc-nd/4.0/`).
 
